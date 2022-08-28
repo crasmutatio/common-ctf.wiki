@@ -10,8 +10,29 @@ Welcome to the common-ctf wiki!
 * [Command line commands - multi-OS](https://ss64.com/)
 * [Living off the land - Windows OS](https://lolbas-project.github.io/)
 
-## Windows Terminal oh-my-zsh instructions
+## Tools
+* [Cybechef](https://gchq.github.io/CyberChef/)
 
+## Learning Platforms
+* [OTW Wargames](https://overthewire.org/wargames/)
+* [TryHackMe](https://tryhackme.com/dashboard)
+* [picoCTF](https://www.picoctf.org/)
+
+## Binary Exploitation
+* [C calling conventions](https://wiki.osdev.org/Calling_Conventions)
+* [x86 calling conventions](https://en.wikipedia.org/wiki/X86_calling_conventions)
+* [Reverse Engineering cracks](https://crackmes.one/)
+* [Intel Software Development Manual](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html)
+* [x86 Instruction Set reference](https://kernfunny.org/x86/)
+* [Exploit education](https://exploit.education/)
+* [VX Underground - !!take care here!!](https://www.vx-underground.org/index.html)
+
+## Windows Terminal oh-my-zsh instructions
+* Install Windows Terminal via the Windows Store
+* Install zsh via `sudo apt install zsh`
+* Install oh-my-zsh via `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
+* Set theme in `.zshrc` to "refined"
+* [See for instance this site for more detail (not the best one)](https://dong-xia.medium.com/installing-and-setting-up-oh-my-zsh-terminal-on-windows-9d7320dd9354)
 
 ## VSCode setup instructions
 * Python extension - extension ID: ms-python.python
