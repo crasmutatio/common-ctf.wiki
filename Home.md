@@ -10,8 +10,12 @@ Welcome to the common-ctf wiki!
 * [Command line commands - multi-OS](https://ss64.com/)
 * [Living off the land - Windows OS](https://lolbas-project.github.io/)
 
-## VSCode
-* Python extension
-* WSL remote extension
+## Windows Terminal oh-my-zsh instructions
+
+
+## VSCode setup instructions
+* Python extension - extension ID: ms-python.python
+* WSL remote extension - extension ID: ms-vscode-remote.remote-wsl
 * Start Code from WSL in current folder - `code .`
 * Find local Windows 'folder' in WSL - `explorer.exe .`
+* Add GIT to WSL - Ubuntu: `sudo apt install git-all`
