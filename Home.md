@@ -11,7 +11,7 @@ Welcome to the common-ctf wiki!
 * [Living off the land - Windows OS](https://lolbas-project.github.io/)
 
 ## Tools
-* [Cybechef](https://gchq.github.io/CyberChef/)
+* [Cyberchef](https://gchq.github.io/CyberChef/)
 
 ## Learning Platforms
 * [OTW Wargames](https://overthewire.org/wargames/)
