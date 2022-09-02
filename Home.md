@@ -35,6 +35,7 @@ Welcome to the common-ctf wiki!
 * Install oh-my-zsh via `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
 * Or use wget `sh -c "$(wget -O- https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
 * Set theme in `.zshrc` to "refined"
+* When using agnoster theme add fonts - `sudo apt install fonts-powerline`
 * Set default shell for user via `chsh -s $(which zsh)`
 * [See for instance this site for more detail (not the best one)](https://dong-xia.medium.com/installing-and-setting-up-oh-my-zsh-terminal-on-windows-9d7320dd9354)
 
