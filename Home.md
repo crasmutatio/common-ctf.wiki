@@ -27,8 +27,8 @@ Welcome to the common-ctf wiki!
 * [Exploit education](https://exploit.education/)
 * [VX Underground - !!take care here!!](https://www.vx-underground.org/index.html)
 
-## Windows Terminal oh-my-zsh instructions
-* Install Windows Terminal via the Windows Store
+## Terminal oh-my-zsh instructions
+* Install Windows Terminal via the Windows Store or use any terminal on Linux
 * Install zsh via `sudo apt install zsh`
 * Install curl via `sudo apt install curl`
 * Install git via `sudo apt install git`
