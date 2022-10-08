@@ -45,3 +45,8 @@ Welcome to the common-ctf wiki!
 * Start Code from WSL in current folder - `code .`
 * Find local Windows 'folder' in WSL - `explorer.exe .`
 * Add GIT to WSL - Ubuntu: `sudo apt install git-all`
+
+## Nessus start
+* /bin/systemctl start nessusd.service
+* https://localhost/8834
+* logon local
