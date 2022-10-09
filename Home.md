@@ -9,6 +9,9 @@ Welcome to the common-ctf wiki!
 * [Python3 unicode bytes vs string](https://betterprogramming.pub/strings-unicode-and-bytes-in-python-3-everything-you-always-wanted-to-know-27dc02ff2686)
 * [Command line commands - multi-OS](https://ss64.com/)
 * [Living off the land - Windows OS](https://lolbas-project.github.io/)
+* [Payloads and lots of tools](https://github.com/swisskyrepo/PayloadsAllTheThings)
+* [Reverse Shell cheat sheet](https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Reverse%20Shell%20Cheatsheet.md)
+
 
 ## Tools
 * [Cyberchef](https://gchq.github.io/CyberChef/)
