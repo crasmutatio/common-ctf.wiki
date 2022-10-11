@@ -11,6 +11,8 @@ Welcome to the common-ctf wiki!
 * [Living off the land - Windows OS](https://lolbas-project.github.io/)
 * [Payloads and lots of tools](https://github.com/swisskyrepo/PayloadsAllTheThings)
 * [Reverse Shell cheat sheet](https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Reverse%20Shell%20Cheatsheet.md)
+* [Website for MD5 hash cracking (lookup, non-salted)](https://crackstation.net/)
+
 
 
 ## Tools
